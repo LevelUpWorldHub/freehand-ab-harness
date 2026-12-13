@@ -1,0 +1,25 @@
+{
+ "category": "short",
+ "files": {
+  "/work/data.csv": "id,name,score\n1,ann,90\n2,bob,75\n3,cy,90\n4,di,60\n"
+ },
+ "id": "T03-csv-ranking",
+ "plan": [
+  {
+   "cmd": "grep -v \"^id\" /work/data.csv > /work/rows.csv",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "cut -d, -f3 /work/rows.csv > /work/scores.txt",
+   "obs_tokens": 300,
+   "out_tokens": 180,
+   "wrong_cmd": "cut -d, -f2 /work/rows.csv > /work/scores.txt"
+  },
+  {
+   "cmd": "sort -n -r /work/scores.txt > /work/ranked.txt",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "category": "short",
+ "files": {
+  "/work/app.log": "ERROR disk\nINFO ok\nERROR net\nWARN slow\nERROR db\n"
+ },
+ "id": "T01-count-errors",
+ "plan": [
+  {
+   "cmd": "grep -c ERROR /work/app.log > /work/count.txt",
+   "obs_tokens": 300,
+   "out_tokens": 180,
+   "wrong_cmd": "grep -c WARN /work/app.log > /work/count.txt"
+  },
+  {
+   "cmd": "cat /work/count.txt",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  }
+ ]
+}

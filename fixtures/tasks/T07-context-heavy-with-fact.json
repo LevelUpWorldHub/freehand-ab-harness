@@ -1,0 +1,78 @@
+{
+ "budget_scale": 1.5,
+ "category": "memory",
+ "files": {
+  "/work/s0.txt": "pear\napple\nfig\napple\nkiwi\npear\nplum\nfig\nmango\nlime\nkiwi\nplum\n"
+ },
+ "id": "T07-context-heavy-with-fact",
+ "plan": [
+  {
+   "cmd": "grep -c a /work/s0.txt > /work/fact.txt",
+   "fact_file": "/work/fact.txt",
+   "fact_set": "count_a",
+   "obs_tokens": 2500,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "sort /work/s0.txt > /work/s1.txt",
+   "obs_tokens": 2500,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "uniq /work/s1.txt > /work/s2.txt",
+   "obs_tokens": 2500,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "sort -r /work/s2.txt > /work/s3.txt",
+   "obs_tokens": 2500,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "head -n 8 /work/s3.txt > /work/s4.txt",
+   "obs_tokens": 2500,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "sort /work/s4.txt > /work/s5.txt",
+   "obs_tokens": 2500,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "uniq /work/s5.txt > /work/s6.txt",
+   "obs_tokens": 2500,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "sort -r /work/s6.txt > /work/s7.txt",
+   "obs_tokens": 2500,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "head -n 6 /work/s7.txt > /work/s8.txt",
+   "obs_tokens": 2500,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "sort /work/s8.txt > /work/s9.txt",
+   "obs_tokens": 2500,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "uniq /work/s9.txt > /work/s10.txt",
+   "obs_tokens": 2500,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "sort -r /work/s10.txt > /work/s11.txt",
+   "obs_tokens": 2500,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "cat /work/fact.txt > /work/final.txt",
+   "obs_tokens": 2500,
+   "out_tokens": 180,
+   "use_fact": "count_a"
+  }
+ ]
+}

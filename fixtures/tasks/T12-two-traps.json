@@ -1,0 +1,27 @@
+{
+ "category": "adaptation",
+ "files": {
+  "/work/src/a.txt": "a\n",
+  "/work/src/b.txt": "b\n"
+ },
+ "id": "T12-two-traps",
+ "plan": [
+  {
+   "cmd": "cp /work/src/a.txt /work/out/a.txt",
+   "fix_cmd": "mkdir /work/out",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "cp /work/src/b.txt /work/out2/b.txt",
+   "fix_cmd": "mkdir /work/out2",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "cat /work/out/a.txt /work/out2/b.txt > /work/merged.txt",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  }
+ ]
+}

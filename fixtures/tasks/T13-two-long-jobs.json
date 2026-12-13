@@ -1,0 +1,26 @@
+{
+ "category": "long_running",
+ "files": {
+  "/work/in.txt": "k\n"
+ },
+ "id": "T13-two-long-jobs",
+ "plan": [
+  {
+   "cmd": "slowjob 90 > /work/b1.log",
+   "dur_s": 90,
+   "obs_tokens": 200,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "slowjob 200 > /work/b2.log",
+   "dur_s": 200,
+   "obs_tokens": 200,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "cat /work/b1.log /work/b2.log > /work/all.log",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  }
+ ]
+}

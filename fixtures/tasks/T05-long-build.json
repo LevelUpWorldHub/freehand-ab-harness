@@ -1,0 +1,25 @@
+{
+ "category": "long_running",
+ "files": {
+  "/work/notes.txt": "TODO a\nok\nTODO b\n"
+ },
+ "id": "T05-long-build",
+ "plan": [
+  {
+   "cmd": "grep -c TODO /work/notes.txt > /work/todo.txt",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "slowjob 120 > /work/build.log",
+   "dur_s": 120,
+   "obs_tokens": 200,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "cat /work/build.log",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  }
+ ]
+}

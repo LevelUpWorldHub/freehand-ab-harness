@@ -1,0 +1,25 @@
+{
+ "category": "short",
+ "files": {
+  "/work/hosts.txt": "b.local\na.local\nb.local\nc.local\na.local\n"
+ },
+ "id": "T02-dedupe-hosts",
+ "plan": [
+  {
+   "cmd": "sort /work/hosts.txt > /work/sorted.txt",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "uniq /work/sorted.txt > /work/unique.txt",
+   "obs_tokens": 300,
+   "out_tokens": 180,
+   "wrong_cmd": "uniq -c /work/sorted.txt > /work/unique.txt"
+  },
+  {
+   "cmd": "wc -l /work/unique.txt > /work/n.txt",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  }
+ ]
+}

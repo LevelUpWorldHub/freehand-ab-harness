@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 Level Up Inc
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------------
+Third-party notice
+
+This software is an independent implementation by Level Up Inc. It is inspired
+by ideas in:
+
+  Zezi Zeng et al., "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+  arXiv:2612.02442, https://arxiv.org/abs/2612.02442
+  and Microsoft's FreeHand repository (MIT License, Copyright (c) Microsoft Corporation).
+
+The paper's authors and Microsoft are not authors of this software and do not
+endorse it. No code from the Microsoft FreeHand repository is included or
+redistributed in this package; this is an independent implementation with our
+own added guardrails (command policy, workspace jail, scoped secret-redacting
+memory, hard usage caps). The paper remains under its own arXiv license terms.
+All task fixtures and simulator parameters in this package are synthetic and
+were written by Level Up Inc.

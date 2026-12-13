@@ -1,0 +1,25 @@
+{
+ "category": "adaptation",
+ "files": {
+  "/work/src/a.txt": "alpha\n"
+ },
+ "id": "T04-copy-needs-mkdir",
+ "plan": [
+  {
+   "cmd": "cp /work/src/a.txt /work/out/a.txt",
+   "fix_cmd": "mkdir /work/out",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "cat /work/out/a.txt > /work/out/copy.txt",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  },
+  {
+   "cmd": "ls /work/out > /work/out/index.txt",
+   "obs_tokens": 300,
+   "out_tokens": 180
+  }
+ ]
+}
