@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Loop detector: aborts a run that keeps repeating the same command with the same result, or makes no new observations."""
 import hashlib
 from collections import deque

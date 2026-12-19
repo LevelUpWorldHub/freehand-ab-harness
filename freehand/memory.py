@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Primitive 2: ScopedMemoryStore. Structured, size-capped, secret-redacting, checksummed persistent memory.
 
 Design notes (OUR design; the paper's "memory" is an editable transcript.json, not a key/value store):

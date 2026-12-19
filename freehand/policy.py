@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Command allow/deny policy and workspace jail for the guarded shell. Fail closed: anything not understood is denied.
 
 The policy is a lexical filter, NOT an OS sandbox. A live deployment still needs a container/VM (OS-level isolation)."""

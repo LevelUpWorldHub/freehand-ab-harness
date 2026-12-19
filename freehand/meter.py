@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Primitive 3: UsageMeter. Hard token, dollar, step and wall-clock caps.
 
 Invariant (tested): the meter never lets recorded usage exceed a cap. Before a model call the worst case
