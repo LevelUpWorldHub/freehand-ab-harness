@@ -15,7 +15,7 @@ Project: Freehand (item 5 of 7) | Stage 3 of 6 | Tracks: **Software/Product** + 
 
 Prototype: `prototype/` (stdlib-only Python 3, dry-run by default, zero network calls, 131 tests). It is **not wired to any LLM**. The "agents" in the dry run are a deterministic simulator driving the real primitives (`sim.py`).
 
-What the deliverable is for: Level Up Inc decides, **per model**, which harness to run its agents under, using evidence from its own tasks instead of a preprint. Secondary use: a reusable guard layer (shell policy + budget meter + scoped memory) that can wrap any harness.
+What the deliverable is for: Level Up World LLC decides, **per model**, which harness to run its agents under, using evidence from its own tasks instead of a preprint. Secondary use: a reusable guard layer (shell policy + budget meter + scoped memory) that can wrap any harness.
 
 ## 2. Architecture
 ```
@@ -141,7 +141,7 @@ Baselines are recorded as null until measured.
 ## 7. Operational playbook
 | Step | Owner | Rule |
 |---|---|---|
-| **New model onboarding** | Level Up Inc | Default to the structured harness. Request an A/B run (this tool) on the suite before the minimal harness is allowed for that model |
+| **New model onboarding** | Level Up World LLC | Default to the structured harness. Request an A/B run (this tool) on the suite before the minimal harness is allowed for that model |
 | **Per-model setting** | agent operators | Harness is a per-model configuration, recorded with the A/B scorecard id and date. Re-test when the model version changes |
 | **Adopt** | owner approval (L1) | Only on ADOPT_MINIMAL with zero safety violations and a documented OS sandbox. Rolling out starts on one non-customer-facing workflow |
 | **Run live trials** | owner approval (L1) | Spend cap, model list, task suite and data scope approved first |

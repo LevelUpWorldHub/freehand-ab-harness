@@ -9,7 +9,7 @@ The three primitives:
 
 The runner benchmarks a Freehand-style minimal harness against a structured multi-tool harness on the same tasks, trials and seeds. It reports pass rate, cost, wall-clock time and safety events, computes task-clustered bootstrap 95% confidence intervals, and recommends a harness per model tier, flagging when a weaker model appears to regress.
 
-Inspired by *Freehand: The Bitter Lesson Comes to Agent Harnesses* (arXiv:2612.02442) and Microsoft's MIT-licensed FreeHand repository. This package is an independent implementation by Level Up Inc, includes no Microsoft code, and is not affiliated with or endorsed by the paper's authors or Microsoft.
+Inspired by *Freehand: The Bitter Lesson Comes to Agent Harnesses* (arXiv:2612.02442) and Microsoft's MIT-licensed FreeHand repository. This package is an independent implementation by Level Up World LLC, includes no Microsoft code, and is not affiliated with or endorsed by the paper's authors or Microsoft.
 
 ## Status
 - Python 3 standard library only. No third-party dependencies.
@@ -66,7 +66,7 @@ python3 freehand_bench.py run --mode live                            # refused, 
 The command policy is a lexical filter plus accounting, **not an OS sandbox**. Known gaps include symlink/hard-link and TOCTOU races and resource exhaustion by allowed commands. A live deployment requires a container or microVM with no network, read-only root, a non-root user and scoped credentials. Never place real credentials in task files or memory.
 
 ## License and citation
-MIT License, Copyright (c) 2026 Level Up Inc. See `LICENSE`, which includes a third-party notice.
+MIT License, Copyright (c) 2026 Level Up World LLC See `LICENSE`, which includes a third-party notice.
 
 If you discuss the underlying idea, please cite:
 > Zezi Zeng et al. *Freehand: The Bitter Lesson Comes to Agent Harnesses.* arXiv:2612.02442. https://arxiv.org/abs/2612.02442

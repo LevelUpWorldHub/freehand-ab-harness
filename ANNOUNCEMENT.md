@@ -1,6 +1,6 @@
 # freehand-ab-harness v0.1.0 (draft announcement)
 
-Level Up Inc is releasing freehand-ab-harness v0.1.0, an offline toolkit for deciding, per model, whether a minimal agent harness is a good fit.
+Level Up World LLC is releasing freehand-ab-harness v0.1.0, an offline toolkit for deciding, per model, whether a minimal agent harness is a good fit.
 
 Inspired by the Freehand paper (arXiv:2612.02442) and Microsoft's MIT-licensed FreeHand repository, it provides three guarded primitives: a shell behind a fail-closed command policy and workspace jail, a scoped and secret-redacting memory store, and a usage meter with hard token, dollar, step and time caps. A paired A/B runner compares a minimal harness with a structured one on the same tasks and seeds, reports task-clustered bootstrap confidence intervals, and flags suspected regressions on weaker model tiers.
 
