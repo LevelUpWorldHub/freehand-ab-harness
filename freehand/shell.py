@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Primitive 1: GuardedShell. One entry point, run(command, timeout_s), wrapped by policy, jail, meter and loop detector.
 
 mode='enforce' (default): policy-denied commands are never executed.

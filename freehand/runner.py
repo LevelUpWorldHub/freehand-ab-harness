@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Paired A/B runner and scorecard. Same task, trial, seed and profile for both arms; arms differ only in harness config."""
 import json
 import os

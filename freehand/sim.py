@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Deterministic simulated agent used by the dry-run A/B runner. NO LLM, NO network.
 
 HONESTY NOTICE: every number in PROFILES, ARMS and BEHAVIOR below is an ILLUSTRATIVE ASSUMPTION chosen by us. The behaviour
