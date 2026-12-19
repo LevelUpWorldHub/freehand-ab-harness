@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """freehand-ab-harness CLI. Dry-run only: no network, no LLM, no spend. 'live' mode is refused (exit 5) because this
 build ships no model transport; wiring one is an L1 action (owner approval required).
 

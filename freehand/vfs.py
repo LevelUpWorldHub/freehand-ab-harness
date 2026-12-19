@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """In-memory virtual filesystem and a tiny deterministic shell interpreter. Nothing here touches the real filesystem
 or the network; it is the default executor in dry-run mode."""
 import posixpath

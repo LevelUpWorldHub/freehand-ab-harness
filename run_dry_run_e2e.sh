@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 # Zero-spend, zero-network end-to-end validation of the public release. Exit non-zero on any failure.
 set -u
 cd "$(dirname "$0")"

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Fixed internal task suite for the dry-run A/B runner. All tasks are deterministic virtual-filesystem tasks.
 Each plan step is the golden command; the simulator decides whether the simulated model executes it faithfully.
 The suite is SYNTHETIC: it exercises the harness primitives and the runner, it is not a proxy for Level Up work."""
