@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 """Deterministic, fail-closed evaluator for schemas/IMPACT_GATE_RULES.json (Pre-Flight Impact Gate)."""
 from __future__ import annotations
 
