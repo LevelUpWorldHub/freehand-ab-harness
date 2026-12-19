@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Level Up Inc
+# Copyright (c) 2026 Level Up World LLC
 import unittest
 
 from freehand.stats import cluster_bootstrap_ci, mean, paired_counts
